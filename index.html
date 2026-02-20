@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LATAGAW — Travel & Hangout</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ───────── NAVIGATION ───────── -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">✦</span>
+      <span class="brand-name">LATAGAW</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#memories">Memories</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ───────── HERO ───────── -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">Where Every Road Leads to a Story</p>
+      <h1 class="hero-title">LATAGAW</h1>
+      <p class="hero-subtitle">A group of friends who wander, laugh, and make memories that last forever.</p>
+      <a href="#gallery" class="btn-primary">View Our Adventures</a>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ───────── ABOUT ───────── -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label">Who We Are</div>
+      <h2 class="section-title">More Than Just Friends —<br /><em>We're a Family of Wanderers</em></h2>
+      <p class="section-desc">
+        LATAGAW is a circle of friends bound not just by friendship, but by a shared love for exploration,
+        laughter, and creating unforgettable experiences. From mountain peaks to hidden beaches,
+        from late-night drives to spontaneous getaways — every moment with us is a chapter worth telling.
+      </p>
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <span class="stat-number">12+</span>
+          <span class="stat-label">Adventures</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">10</span>
+          <span class="stat-label">Members</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">50+</span>
+          <span class="stat-label">Memories</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">∞</span>
+          <span class="stat-label">Laughs</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── GALLERY ───────── -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-label">Our Album</div>
+      <h2 class="section-title">Captured <em>Moments</em></h2>
+      <p class="section-desc">
+        Every photo tells a story. Hover over each one to relive the moment.
+        <br /><strong>To add your own photos:</strong> replace the <code>src</code> of any <code>&lt;img&gt;</code> tag below with your image file path.
+      </p>
+
+      <!-- ── Gallery Grid ── -->
+      <!-- HOW TO ADD PHOTOS:
+           Replace src="your-photo.jpg" with the path to your image.
+           You can also add more .gallery-item blocks following the same pattern.
+           Place your images in the same folder as index.html, then use src="filename.jpg"
+      -->
+      <div class="gallery-grid">
+
+        <div class="gallery-item tall">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800" alt="Adventure 1" />
+          <div class="gallery-caption">
+            <span class="caption-tag">Mountains</span>
+            <p>Summit Bound</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800" alt="Adventure 2" />
+          <div class="gallery-caption">
+            <span class="caption-tag">Nature</span>
+            <p>Into the Wild</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800" alt="Adventure 3" />
+          <div class="gallery-caption">
+            <span class="caption-tag">Beach</span>
+            <p>Waves & Vibes</p>
+          </div>
+        </div>
+
+        <div class="gallery-item wide">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200" alt="Group Hangout" />
+          <div class="gallery-caption">
+            <span class="caption-tag">Together</span>
+            <p>The Whole Squad</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?w=800" alt="Adventure 5" />
+          <div class="gallery-caption">
+            <span class="caption-tag">Road Trip</span>
+            <p>Drive & Discover</p>
+          </div>
+        </div>
+
+        <div class="gallery-item tall">
+          <img src="https://images.unsplash.com/photo-1516939884455-1445c8652f83?w=800" alt="Adventure 6" />
+          <div class="gallery-caption">
+            <span class="caption-tag">Night Out</span>
+            <p>City Lights</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1510925758641-869d353cecc7?w=800" alt="Adventure 7" />
+          <div class="gallery-caption">
+            <span class="caption-tag">Sunset</span>
+            <p>Golden Hour</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=800" alt="Adventure 8" />
+          <div class="gallery-caption">
+            <span class="caption-tag">Explore</span>
+            <p>Hidden Paths</p>
+          </div>
+        </div>
+
+        <div class="gallery-item wide">
+          <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200" alt="Camping" />
+          <div class="gallery-caption">
+            <span class="caption-tag">Camping</span>
+            <p>Under the Stars</p>
+          </div>
+        </div>
+
+      </div>
+      <!-- END Gallery Grid -->
+
+    </div>
+  </section>
+
+  <!-- ───────── MEMORIES / TIMELINE ───────── -->
+  <section class="memories" id="memories">
+    <div class="container">
+      <div class="section-label">Our Timeline</div>
+      <h2 class="section-title">Adventures <em>Through the Years</em></h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2024</span>
+            <h3>The First Big Trip</h3>
+            <p>We packed our bags and hit the road for the very first time as a full group. No plans, just vibes — and it was perfect.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2024</span>
+            <h3>Beach Escape</h3>
+            <p>Sun, sand, and the whole squad. We found a hidden cove and claimed it as our own for a weekend.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2025</span>
+            <h3>Mountain Hike</h3>
+            <p>Early wake-ups, sore legs, and breathtaking views. The summit made every step worth it.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2025</span>
+            <h3>City Nights</h3>
+            <p>Neon lights and midnight eats. We turned the city into our playground and made memories in every corner.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2026</span>
+            <h3>And Many More…</h3>
+            <p>The story of LATAGAW is still being written. Every year brings a new adventure, a new chapter, a new memory.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── QUOTE BANNER ───────── -->
+  <section class="quote-banner">
+    <div class="container">
+      <blockquote>
+        "Not all those who wander are lost — some are just finding the best food spots with their best friends."
+      </blockquote>
+      <cite>— LATAGAW Crew</cite>
+    </div>
+  </section>
+
+  <!-- ───────── MEMBERS ───────── -->
+  <section class="members-section" id="members">
+    <div class="container">
+      <div class="section-label">The Crew</div>
+      <h2 class="section-title">Meet the <em>Latagaws</em></h2>
+      <p class="section-desc">The faces behind every adventure, every laugh, and every unforgettable moment.</p>
+
+      <div class="members-grid">
+        <!-- Replace src and names with your actual member photos and names -->
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="bryan.jpg" alt="Member" />
+          </div>
+          <h4>Member Name</h4>
+          <p>The Navigator</p>
+        </div>
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="ian.jpg" alt="Member" />
+          </div>
+          <h4>Member Name</h4>
+          <p>The Garawasay talent</p>
+        </div>
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="paul.jpg" alt="Member" />
+          </div>
+          <h4>Member Name</h4>
+          <p>The cyber queen</p>
+        </div>
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="vin.jpg" alt="Member" />
+          </div>
+          <h4>Member Name</h4>
+          <p>The Mahamis</p>
+        </div>
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="oval.jpeg" alt="Member" />
+          </div>
+          <h4>Member Name</h4>
+          <p>The Pinakamahamis</p>
+        </div>
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="molina.jpg" alt="Member" />
+          </div>
+          <h4>Member Name</h4>
+          <p>The Free Spirit</p>
+        </div>
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="sh.jpg" alt="Member" />
+          </div>
+          <h4>Member Name</h4>
+          <p>The Driver</p>
+        </div>
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="pudok.jpg" alt="Member" />
+          </div>
+          <h4>Member Name</h4>
+          <p>The Storyteller</p>
+        </div>
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="ang.jpg" alt="Member" />
+          </div>
+          <h4>Member Name</h4>
+          <p>The Comedian</p>
+        </div>
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="jeju.jpg" alt="Member" />
+          </div>
+          <h4>Member Name</h4>
+          <p>The Explorer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── CONTACT / FOOTER ───────── -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-icon">✦</span>
+        <span class="brand-name">LATAGAW</span>
+      </div>
+      <p class="footer-tagline">Travel. Hangout. Repeat.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#memories">Memories</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 LATAGAW. Made with love and wanderlust.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
